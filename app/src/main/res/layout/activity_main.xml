@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Encabezado principal -->
+        <TextView
+            android:id="@+id/txtHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HEADER"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="4dp"/>
+
+        <!-- Fecha del Reporte -->
+        <TextView
+            android:id="@+id/txtFecha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fecha: --"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:textColor="#555555"
+            android:paddingBottom="24dp"/>
+
+        <!-- Bloque Destacado de Ventas -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F0F4C3"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/txtTotal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total: $0.00"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:textColor="#33691E"/>
+
+            <TextView
+                android:id="@+id/txtTransacciones"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Transacciones: 0"
+                android:textSize="14sp"
+                android:gravity="center"
+                android:textColor="#33691E"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Desglose de Métodos de Pago -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Desglose de Caja"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/txtEfectivo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Efectivo: $0.00"
+            android:textSize="18sp"
+            android:paddingVertical="6dp"/>
+
+        <TextView
+            android:id="@+id/txtTarjeta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tarjeta: $0.00"
+            android:textSize="18sp"
+            android:paddingVertical="6dp"/>
+
+        <TextView
+            android:id="@+id/txtZelle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Zelle: $0.00"
+            android:textSize="18sp"
+            android:paddingVertical="6dp"/>
+
+        <!-- Texto de Alerta / Advertencia -->
+        <TextView
+            android:id="@+id/txtAdvertencia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp"
+            android:textStyle="italic"
+            android:textColor="#D32F2F"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:padding="8dp"
+            android:background="#FFEBEE"/>
+
+    </LinearLayout>
+</ScrollView>
